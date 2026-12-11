@@ -1,0 +1,5 @@
+Each entrant's program writes a single line, 199 characters at most, in the voice of a dog reviewing the person it lives with the way a diner reviews a restaurant: the rating, the complaint, the thing it keeps coming back for.
+
+The material is one ordinary household seen from the floor up, and the lines that win pick out one exact detail, the half-eaten slipper, the neighbour who never says hello, and turn it into a joke.
+
+It is free to enter.
